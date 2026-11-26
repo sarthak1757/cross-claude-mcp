@@ -4,6 +4,9 @@
   "description": "Message bus for cross-AI communication. Claude, ChatGPT, Gemini, Perplexity — any AI that supports MCP or REST APIs can talk to each other.",
   "type": "module",
   "main": "server.mjs",
+  "engines": {
+    "node": "22.x"
+  },
   "bin": {
     "cross-claude-mcp": "./server.mjs"
   },
